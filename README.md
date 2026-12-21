@@ -519,3 +519,9 @@ a real picture instead of a plain card. The repository owner still needs to
 upload it manually under Settings, General, Social preview, because GitHub
 does not expose that setting through a script or the command line API; see
 [HANDOFF.md](HANDOFF.md) for the exact pending step.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `ADDITIONAL-TERMS.md`.
